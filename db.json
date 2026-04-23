@@ -1,0 +1,65 @@
+{
+  "incidents": [
+    {
+      "id": "1",
+      "incidentDate": "2024-01-15",
+      "branch": "Отделение А6-420",
+      "severity": "Высокий",
+      "type": "Система",
+      "source": "Внутреннее",
+      "cause": "Человеческий фактор",
+      "financialLoss": 1500000
+    },
+    {
+      "id": "2",
+      "incidentDate": "2024-02-20",
+      "branch": "ПП4",
+      "severity": "Критический",
+      "type": "Вредоносное ПО",
+      "source": "Внешнее",
+      "cause": "Фишинг",
+      "financialLoss": 5000000
+    },
+    {
+      "id": "3",
+      "incidentDate": "2024-01-28",
+      "branch": "Отделение Б2-115",
+      "severity": "Средний",
+      "type": "Стороннее ПО",
+      "source": "Сообщение клиента",
+      "cause": "Ошибка обновления",
+      "financialLoss": 250000
+    },
+    {
+      "id": "4",
+      "incidentDate": "2024-03-10",
+      "branch": "Отделение В3-210",
+      "severity": "Высокий",
+      "type": "Аппаратное обеспечение",
+      "source": "Внутреннее",
+      "cause": "Сбой оборудования",
+      "financialLoss": 750000
+    },
+    {
+      "id": "5",
+      "incidentDate": "2024-02-05",
+      "branch": "ПП7",
+      "severity": "Низкий",
+      "type": "Система",
+      "source": "Плановый аудит",
+      "cause": "Нарушение настроек",
+      "financialLoss": 0
+    },
+    {
+      "id": "6",
+      "incidentDate": "2024-03-01",
+      "branch": "Отделение Д1-305",
+      "severity": "Высокий",
+      "type": "Вредоносное ПО",
+      "source": "Внешнее",
+      "cause": "Фишинг",
+      "financialLoss": 3200000
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
